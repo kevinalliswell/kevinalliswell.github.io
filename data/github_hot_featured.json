@@ -120,6 +120,12 @@
   ],
   "release_tag": "gpu-check-v0.1.0"
  },
+ "Reukix/Reloc": {
+  "dates": [
+   "2026-11-29"
+  ],
+  "release_tag": "v1.0.6"
+ },
  "RoutineMiku/apkstart": {
   "dates": [
    "2026-11-18"
@@ -137,6 +143,12 @@
    "2026-11-21"
   ],
   "release_tag": "v4.5.11"
+ },
+ "XinaTian/MROffice": {
+  "dates": [
+   "2026-11-29"
+  ],
+  "release_tag": "v0.1.9"
  },
  "affaan-m/ECC": {
   "dates": [
@@ -360,6 +372,12 @@
    "2026-10-29",
    "2026-11-05",
    "2026-11-07"
+  ],
+  "release_tag": ""
+ },
+ "google-gemini/demolab": {
+  "dates": [
+   "2026-11-29"
   ],
   "release_tag": ""
  },
@@ -606,11 +624,18 @@
   ],
   "release_tag": "v4.3.2"
  },
+ "nexu-io/opengame": {
+  "dates": [
+   "2026-11-29"
+  ],
+  "release_tag": ""
+ },
  "nightly-labs/openbot": {
   "dates": [
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-29"
   ],
-  "release_tag": "v0.80.0"
+  "release_tag": "v0.81.1"
  },
  "obra/superpowers": {
   "dates": [
