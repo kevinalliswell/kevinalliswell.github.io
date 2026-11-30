@@ -11,6 +11,12 @@
   ],
   "release_tag": ""
  },
+ "Ash793318/windows-hardware-monitor": {
+  "dates": [
+   "2026-12-01"
+  ],
+  "release_tag": "v4.1.0"
+ },
  "BaaRai/ARTEX": {
   "dates": [
    "2026-11-24"
@@ -477,9 +483,10 @@
  },
  "heygen-com/hyperframes": {
   "dates": [
-   "2026-11-18"
+   "2026-11-18",
+   "2026-12-01"
   ],
-  "release_tag": "v0.9.64"
+  "release_tag": "v0.10.2"
  },
  "hitkeeen/blender-ai-mcp-addon": {
   "dates": [
@@ -537,6 +544,12 @@
    "2026-11-18"
   ],
   "release_tag": "v1.0.7"
+ },
+ "leaf7684/windows-modern-media-player": {
+  "dates": [
+   "2026-12-01"
+  ],
+  "release_tag": "v4.4.5"
  },
  "libracoder/kiri": {
   "dates": [
@@ -732,6 +745,12 @@
   ],
   "release_tag": "v0.2.0"
  },
+ "pithings/unkernel": {
+  "dates": [
+   "2026-12-01"
+  ],
+  "release_tag": "v0.3.0-261130-3ef745b"
+ },
  "qianyiai/KuroCat": {
   "dates": [
    "2026-11-28"
@@ -780,9 +799,10 @@
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
    "2026-11-28",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
-  "release_tag": "v2026.11.29.05"
+  "release_tag": "v2026.11.30.03"
  },
  "xcl-dev/xcl": {
   "dates": [
