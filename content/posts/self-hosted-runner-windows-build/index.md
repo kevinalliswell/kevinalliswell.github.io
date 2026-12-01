@@ -257,7 +257,46 @@ $jobs = [math]::Max(1, [math]::Min(4, [math]::Floor([math]::Min($freeRam, $freeC
 
 ---
 
-## 十、上线检查清单
+## 十、初始化脚本下载
+
+我把前面几节的做法整理成了一个通用脚本：**[init-windows-runner.ps1](init-windows-runner.ps1)**（PowerShell 5.1 及以上，纯 ASCII）。它按顺序做六件事：
+
+1. 检查前置工具。缺 Git/bash、缺 MSVC 都会提示，但不会替你安装。
+2. 下载 runner，SHA-256 对不上就中止。
+3. 注册 runner。令牌在提示框里输入，不写入任何文件。
+4. 写 `.env`：PATH、工具缓存目录，代理可选。
+5. 可选：从 NuGet 预置 Python，SHA-512 对不上就中止。
+6. 注册“登录时启动、普通权限”的计划任务。
+
+> ⚠️ **运行前请务必读完下面的安全提醒**
+>
+> - **先读脚本，再运行。** 来自网上的脚本都应先通读一遍，这个也不例外。
+> - **校验文件完整性。** 下载后在 PowerShell 里运行 `Get-FileHash .\init-windows-runner.ps1`，结果应为：
+>   `B2E4821895B2E55D5B45EE48B0D9E3FDC31A7AF94E7BFF828D5920B6A8BFBC2C`。对不上就不要运行。
+> - **不要用管理员身份运行。** 脚本检测到管理员权限会直接退出，以免 `setup-python` 覆盖本机已有的 Python（见坑 2）。VS Build Tools 请你自己以管理员身份单独安装。
+> - **哈希值要从官方页面复制。** runner 的 SHA-256 来自 GitHub `actions/runner` 的 release 页，Python 包的 SHA-512 来自 nuget.org，不要用别人转发的值。
+> - **注册令牌当密码对待。** 它约一小时后过期，不要贴进聊天记录、截图或脚本文件。
+> - **只给私有仓库用。** 公开仓库的 fork PR 可以在你的电脑上执行任意代码。
+> - **用一台专用或闲置的电脑。** 构建作业会占满 CPU，测试还会安装、卸载软件，不要放在跑生产业务或存放敏感数据的机器上。
+> - **系统设置脚本不改。** 电源、睡眠、自动登录、页面文件、防火墙都不碰，只在最后打印建议，由你自己决定。
+
+用法示例：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\init-windows-runner.ps1 `
+  -RepoUrl https://github.com/<owner>/<repo> -RunnerName build-01 -Labels build `
+  -RunnerVersion <版本号> -RunnerSha256 <release 页上的 SHA-256> `
+  -Proxy http://127.0.0.1:<端口> `
+  -PythonVersion <3.12.x> -PythonNupkgSha512 <nuget.org 上的 SHA-512>
+```
+
+最后两行参数（代理、预置 Python）可以不加。
+
+> 这个脚本是把文中的手工步骤整理成的通用版本，**整份脚本还没有在真实机器上完整跑过**。第一次请在不重要的电脑上运行，出问题先看输出和 `_diag` 目录下的日志。
+
+---
+
+## 十一、上线检查清单
 
 | 项目 | 检查方法 |
 |------|----------|
