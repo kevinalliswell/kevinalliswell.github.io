@@ -114,6 +114,12 @@
   ],
   "release_tag": "v0.23.2"
  },
+ "Nwflower/Reims-Go": {
+  "dates": [
+   "2026-12-02"
+  ],
+  "release_tag": "v0.2.11"
+ },
  "Pixel679-cmyk/windows-titlebar-blur-customizer": {
   "dates": [
    "2026-11-28"
@@ -149,6 +155,12 @@
    "2026-11-18"
   ],
   "release_tag": "v0.4.0"
+ },
+ "Wangdev0/ebti": {
+  "dates": [
+   "2026-12-02"
+  ],
+  "release_tag": "v1.0.0"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
   "dates": [
@@ -553,9 +565,10 @@
  },
  "libracoder/kiri": {
   "dates": [
-   "2026-11-17"
+   "2026-11-17",
+   "2026-12-02"
   ],
-  "release_tag": "v0.2.1"
+  "release_tag": "v0.3.0"
  },
  "mdiri-ai/SoduWork": {
   "dates": [
@@ -757,6 +770,12 @@
   ],
   "release_tag": "v5.1.3"
  },
+ "readmet3xt-lab/foxhound": {
+  "dates": [
+   "2026-12-02"
+  ],
+  "release_tag": "v0.8.2"
+ },
  "simonw/llm": {
   "dates": [
    "2026-11-04"
@@ -795,6 +814,12 @@
    "2026-11-23"
   ],
   "release_tag": ""
+ },
+ "thedotmack/claude-mem": {
+  "dates": [
+   "2026-12-02"
+  ],
+  "release_tag": "v17.1.3"
  },
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
