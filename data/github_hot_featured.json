@@ -132,6 +132,12 @@
   ],
   "release_tag": ""
  },
+ "ProjectLeonida/mandy": {
+  "dates": [
+   "2026-12-03"
+  ],
+  "release_tag": ""
+ },
  "R0Y00/Xbox2Windows": {
   "dates": [
    "2026-11-23"
@@ -664,6 +670,24 @@
   ],
   "release_tag": "v4.3.2"
  },
+ "mxhm11cr/WSM": {
+  "dates": [
+   "2026-12-03"
+  ],
+  "release_tag": "v0.2.1"
+ },
+ "n8n-io/nod": {
+  "dates": [
+   "2026-12-03"
+  ],
+  "release_tag": "nod-v0.10.7"
+ },
+ "nextlevelbuilder/ui-ux-pro-max-skill": {
+  "dates": [
+   "2026-12-03"
+  ],
+  "release_tag": "v2.15.0"
+ },
  "nexu-io/opengame": {
   "dates": [
    "2026-11-29"
@@ -673,9 +697,10 @@
  "nightly-labs/openbot": {
   "dates": [
    "2026-11-27",
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-03"
   ],
-  "release_tag": "v0.81.1"
+  "release_tag": "v0.82.0"
  },
  "obra/superpowers": {
   "dates": [
