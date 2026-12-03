@@ -42,7 +42,7 @@ description: "Agent 的本质是「模型带着工具跑循环」，300 行代�
 
 Anthropic 在《Building Effective Agents》（2024 年 12 月，这个领域的「原典」）里做了一个更工程化的切分：把所有 LLM 自主系统统称 agentic systems，其下分两类——**Workflow** 是让 LLM 沿着你预先写死的代码路径走（提示链、路由、并行、编排者-工人、评估者-优化者五种可组合模式）；**Agent** 则是让 LLM 自己动态决定流程和工具用法。该文最反直觉也最有价值的建议是：**从最简单的方案开始，绝大多数场景 Workflow 就够了，确实需要灵活性再上 Agent**。
 
-![Agent 的一次循环：模型只表达意图，执行全靠 Harness](imgs/01-agent-loop.jpg)
+![Agent 的一次循环：模型只表达意图，执行全靠 Harness](imgs/01-agent-loop.webp)
 
 ### 循环里到底发生了什么
 
@@ -72,7 +72,7 @@ sequenceDiagram
 
 理解 Harness 为什么重要，最好的方式是回看这条时间线——你会发现**循环从来不是瓶颈**。
 
-![Agent 简史：循环早就有了，缺的是反馈闭环](imgs/02-history.jpg)
+![Agent 简史：循环早就有了，缺的是反馈闭环](imgs/02-history.webp)
 
 **2022 年 10 月，ReAct 论文**（Princeton + Google Brain）。学术界证明了让 LLM 交替生成"推理"和"行动"（Thought → Action → Observation）比单纯推理或单纯行动都强：接上 Wikipedia API 后显著缓解幻觉，在 ALFWorld 任务上成功率绝对提升 34%。「推理与行动交替循环」这个范式从此确立。
 
@@ -166,7 +166,7 @@ Harness 本义是**马具、挽具**——把马套进马车的那套装置。�
 
 把 Claude Agent SDK 的能力清单、微软 HarnessAgent 的组件包、LangChain 的解剖文对照着读，会发现三家列的东西高度一致。我把它们合并成一张图和一张表：
 
-![Harness 解剖：模型之外的一切](imgs/03-harness-components.jpg)
+![Harness 解剖：模型之外的一切](imgs/03-harness-components.webp)
 
 | 组件 | 干什么 | 以 Claude Code 为例 |
 |------|--------|---------------------|
@@ -191,7 +191,7 @@ Anthropic 的工程博客把 Harness 的设计哲学浓缩成一句话，意译�
 
 「Harness 很重要」不能只是嘴上说说，好在这件事**可以量化**。
 
-![同一个模型，换个 Harness 差多少](imgs/04-harness-evidence.jpg)
+![同一个模型，换个 Harness 差多少](imgs/04-harness-evidence.webp)
 
 **证据一：SWE-agent 论文（NeurIPS 2024）——3.8% 到 12.5%。** Princeton 团队提出 ACI（Agent-Computer Interface，Agent-计算机接口）概念：**Agent 需要的界面和人类不一样**。人类用 vim 滚屏看文件很舒服，模型需要的是「一次 100 行的窗口 + 明确的行号」；人类能从 3000 行 grep 输出里扫到重点，模型会被淹死，需要输出精简的专用搜索；模型编辑文件容易改错行，编辑命令就该内置 lint 即时反馈。仅凭这套接口设计，GPT-4 Turbo 在 SWE-bench 上的解题率从此前最好的 3.8% 提到 12.5%——**3 倍多，模型一个字没动**。
 
@@ -223,7 +223,7 @@ Anthropic 的工程博客把 Harness 的设计哲学浓缩成一句话，意译�
 
 如果说第三节的 30 行代码是「能跑」，那从「能跑」到「能用」要翻四座山。这也是各家 Harness 真正拉开差距的地方。
 
-![Harness 的四大工程难题](imgs/05-four-challenges.jpg)
+![Harness 的四大工程难题](imgs/05-four-challenges.webp)
 
 ### 难题一：上下文管理——最稀缺的资源不是算力，是注意力
 
@@ -269,7 +269,7 @@ Thoughtworks 的 Birgitta Böckeler 给验证体系做过一个漂亮的分类�
 
 Harness 的知识大多不在论文里，而在开源代码里。下面这张图谱是我按「设计哲学」整理的（star 数为 2026 年 8 月初的约数，可能变动；重点看每个项目教你的那一课）：
 
-![学 Harness 的开源项目地图](imgs/06-oss-map.jpg)
+![学 Harness 的开源项目地图](imgs/06-oss-map.webp)
 
 ### 极简派：先懂骨架
 
