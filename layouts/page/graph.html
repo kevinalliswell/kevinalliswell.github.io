@@ -18,9 +18,9 @@
     </div>
 </div>
 
-<script src="/js/force-graph.min.js"></script>
+<script defer src="{{ "js/force-graph.min.js" | relURL }}"></script>
 <script>
-(function () {
+document.addEventListener('DOMContentLoaded', function () {
     var el = document.getElementById('knowledge-graph');
     var legendEl = document.getElementById('graph-legend');
     if (!el || typeof ForceGraph === 'undefined') return;
@@ -121,9 +121,9 @@
             });
         })
         .catch(function (e) {
-            el.innerHTML = '<p style="padding:2rem">图谱数据加载失败：' + e.message + '</p>';
+            el.textContent = '图谱数据加载失败：' + e.message;
         });
-})();
+});
 </script>
 
 {{ partialCached "footer/footer" . }}

@@ -12,22 +12,25 @@
 """
 
 import re
-import sys
 from pathlib import Path
 
 # 路径 → 分类 映射
 CATEGORY_RULES = {
-    "content/news/": '["日报"]',
-    "content/posts/work/": '["工作"]',
-    "content/posts/life/": '["生活"]',
+    ("content", "news"): '["日报"]',
+    ("content", "posts", "news"): '["日报"]',
+    ("content", "posts", "work"): '["工作"]',
+    ("content", "posts", "life"): '["生活"]',
 }
 DEFAULT_CATEGORY = '["技术"]'
 
 
 def detect_category(filepath: str) -> str:
     """根据文件路径确定分类。"""
+    parts = Path(filepath).parts
+    if "content" in parts:
+        parts = parts[parts.index("content"):]
     for prefix, category in CATEGORY_RULES.items():
-        if prefix in filepath:
+        if parts[:len(prefix)] == prefix:
             return category
     return DEFAULT_CATEGORY
 
@@ -35,68 +38,61 @@ def detect_category(filepath: str) -> str:
 def needs_category_fix(content: str) -> bool:
     """检查文章是否缺少分类或分类为空。"""
     # 提取 frontmatter
-    match = re.match(r"^---\n(.*?\n)---", content, re.DOTALL)
+    match = re.match(r"^---\r?\n(.*?)\r?\n---(?:\r?\n|$)", content, re.DOTALL)
     if not match:
         return False
 
     frontmatter = match.group(1)
 
     # 没有 categories 字段
-    if not re.search(r"^categories:", frontmatter, re.MULTILINE):
+    category_line = re.search(r"^categories:[ \t]*([^\r\n]*)", frontmatter, re.MULTILINE)
+    if not category_line:
         return True
 
-    # categories 为空列表
-    if re.search(r'^categories:\s*\[\s*\]\s*$', frontmatter, re.MULTILINE):
-        return True
-
-    return False
+    value = category_line.group(1).split("#", 1)[0].strip()
+    if value:
+        return value in {"null", "~", '""', "''"} or bool(re.fullmatch(r"\[\s*\]", value))
+    # 空标量与 YAML 多行列表必须区分，不能覆盖已有分类。
+    for line in frontmatter[category_line.end():].splitlines():
+        if not line.strip() or line.lstrip().startswith("#"):
+            continue
+        return not bool(re.match(r"^\s*-\s+\S", line))
+    return True
 
 
 def fix_category(content: str, category: str) -> str:
     """补全或修复文章的分类。"""
-    match = re.match(r"^---\n(.*?\n)---", content, re.DOTALL)
-    if not match:
+    match = re.match(r"^---\r?\n(.*?)\r?\n---(?:\r?\n|$)", content, re.DOTALL)
+    if not match or not needs_category_fix(content):
         return content
 
     frontmatter = match.group(1)
+    newline = "\r\n" if content.startswith("---\r\n") else "\n"
 
     if re.search(r"^categories:", frontmatter, re.MULTILINE):
         # 替换空分类
         new_frontmatter = re.sub(
-            r'^categories:\s*\[\s*\]\s*\n',
-            f'categories: {category}\n',
+            r'^categories:[^\r\n]*',
+            f'categories: {category}',
             frontmatter,
             flags=re.MULTILINE,
         )
     else:
-        # 在 tags 后面插入 categories，如果没有 tags 则在 draft 后面
-        if re.search(r"^tags:", frontmatter, re.MULTILINE):
-            new_frontmatter = re.sub(
-                r'^(tags:.*\n)',
-                rf'\1categories: {category}\n',
-                frontmatter,
-                flags=re.MULTILINE,
-            )
-        else:
-            new_frontmatter = re.sub(
-                r'^(draft:.*\n)',
-                rf'\1categories: {category}\n',
-                frontmatter,
-                flags=re.MULTILINE,
-            )
+        new_frontmatter = frontmatter + newline + f"categories: {category}"
 
-    return content.replace(frontmatter, new_frontmatter, 1)
+    return content[:match.start(1)] + new_frontmatter + content[match.end(1):]
 
 
 def main():
-    content_dir = Path("content/posts")
-    if not content_dir.exists():
-        print("content/posts not found, skipping.")
-        return
-
     fixed_files = []
 
-    for md_file in content_dir.rglob("*.md"):
+    for md_file in sorted(Path("content").rglob("*.md")):
+        if md_file.parts[1:2] not in [("posts",), ("news",)] or md_file.name == "_index.md":
+            continue
+        # Hugo leaf bundle 中的配图 prompt/outline 是资源，不是文章。
+        if any((parent / "index.md").is_file() and parent / "index.md" != md_file
+               for parent in md_file.parents):
+            continue
         filepath = str(md_file)
         content = md_file.read_text(encoding="utf-8")
 
@@ -117,8 +113,7 @@ def main():
     else:
         print("All posts already have categories, nothing to fix.")
 
-    # 返回非零表示有修改（供 CI 判断是否需要 commit）
-    sys.exit(0 if not fixed_files else 2)
+    # 修改是成功结果；CI 用 git diff 判断是否需要提交，异常仍返回非零。
 
 
 if __name__ == "__main__":

@@ -6,9 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: github-hot-digest
@@ -20,7 +18,13 @@ defaults:
 
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     env:
       TZ: Asia/Shanghai
       HOT_REPOS_FOCUS_KEYWORDS: ${{ vars.HOT_REPOS_FOCUS_KEYWORDS }}
@@ -43,13 +47,11 @@ jobs:
       HOT_REPOS_LLM_BASE_URL: ${{ vars.HOT_REPOS_LLM_BASE_URL || secrets.HOT_REPOS_LLM_BASE_URL }}
       HOT_REPOS_LLM_MODEL: ${{ vars.HOT_REPOS_LLM_MODEL || secrets.HOT_REPOS_LLM_MODEL }}
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
-      HUGO_VERSION: 0.157.0
     steps:
       - name: Checkout
         uses: actions/checkout@v6
         with:
-          submodules: recursive
-          fetch-depth: 0
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -70,6 +72,7 @@ jobs:
             "content/news/github-hot-${{ steps.vars.outputs.publish_date }}.md"
 
       - name: Commit digest post
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -80,39 +83,20 @@ jobs:
             exit 0
           fi
           git commit -m "feat: publish GitHub hot digest for ${{ steps.vars.outputs.publish_date }}"
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then
+              break
+            fi
+            if [[ "$attempt" == 3 ]]; then exit 1; fi
+          done
+          echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - name: Install Hugo CLI
-        run: |
-          wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-          sudo dpkg -i ${{ runner.temp }}/hugo.deb
-
-      - name: Install Dart Sass
-        run: sudo snap install dart-sass
-
-      - name: Setup Pages
-        id: pages
-        uses: actions/configure-pages@v5
-
-      - name: Install Node.js dependencies
-        run: "[[ -f package-lock.json || -f npm-shrinkwrap.json ]] && npm ci || true"
-
-      - name: Build with Hugo
-        env:
-          HUGO_CACHEDIR: ${{ runner.temp }}/hugo_cache
-          HUGO_ENVIRONMENT: production
-          TZ: Asia/Shanghai
-        run: |
-          hugo \
-            --gc \
-            --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/"
-
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: ./public
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+  deploy:
+    needs: publish
+    if: needs.publish.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/hugo.yml

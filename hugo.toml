@@ -5,6 +5,14 @@ theme = 'stack'
 
 defaultContentLanguage = "zh"
 hasCJKLanguage = true
+enableRobotsTXT = true
+
+[services]
+  [services.rss]
+    limit = 30
+
+[imaging]
+  quality = 82
 
 [pagination]
   pagerSize = 10
@@ -116,6 +124,7 @@ hasCJKLanguage = true
 
 [params]
   author       = "Kevin"
+  favicon      = "/favicon.svg"
   mainSections = ["posts"]
 
   [params.sidebar]
@@ -161,7 +170,7 @@ hasCJKLanguage = true
     autoOrient = false
     [params.imageProcessing.content]
       enabled = true
-      widths  = [800, 1600, 2400]
+      widths  = [800, 1440]
     [params.imageProcessing.thumbnail]
       enabled = true
 

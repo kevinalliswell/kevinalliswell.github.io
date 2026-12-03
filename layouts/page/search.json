@@ -1,0 +1,20 @@
+{{- /* 搜索覆盖手写文章（全文索引）与自动日报（标题+摘要索引，控制 JSON 体积）。 */ -}}
+{{- $posts := where site.RegularPages "Type" "posts" -}}
+{{- $news := where site.RegularPages "Type" "news" -}}
+{{- $result := slice -}}
+{{- range $posts -}}
+    {{- $data := dict "title" .Title "date" .Date "permalink" .RelPermalink "content" .Plain -}}
+    {{- with partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) -}}
+        {{- $data = merge $data (dict "image" .Permalink) -}}
+    {{- end -}}
+    {{- $result = $result | append $data -}}
+{{- end -}}
+{{- range $news -}}
+    {{- $summary := .Description | default (.Summary | plainify) -}}
+    {{- $data := dict "title" .Title "date" .Date "permalink" .RelPermalink "content" $summary -}}
+    {{- with partial "helper/image" (dict "Image" .Params.image "Resources" .Resources "Context" .) -}}
+        {{- $data = merge $data (dict "image" .Permalink) -}}
+    {{- end -}}
+    {{- $result = $result | append $data -}}
+{{- end -}}
+{{- jsonify $result -}}
