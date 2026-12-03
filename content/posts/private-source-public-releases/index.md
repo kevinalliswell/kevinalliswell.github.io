@@ -63,7 +63,7 @@ description: "源码要保密，安装包却要让客户随时能下载、能自
 
 可以把它理解成餐厅的**后厨与出餐口**。后厨不对外开放，但出餐口是公开的；端出去的菜必须是后厨做好、尝过的那一盘，出餐口的人不能自己再炒一遍。
 
-![源码与发布资产分仓模式总览](imgs/01.jpg)
+![源码与发布资产分仓模式总览](imgs/01.webp)
 
 很多团队已经在用这种模式：桌面软件的自动更新经常指向一个专门的 `xxx-releases` 仓库，仓库简介写着“仅二进制，不含源码”。它不是什么新技术，而是**把已有的平台能力，按访问意图重新排列**。
 
@@ -262,7 +262,7 @@ https://github.com/acme/app-releases/releases/latest/download/<文件名>
 
 关于 GitHub Actions 的更多自动化用法，可以参考我之前写的[用 GitHub Actions 自动生成并发布 GitHub 热点项目日报](/posts/github-hot-digest-automation/)。
 
-![自动镜像发布的五个步骤](imgs/02.jpg)
+![自动镜像发布的五个步骤](imgs/02.webp)
 
 ---
 
@@ -295,7 +295,7 @@ https://github.com/acme/app-releases/releases/latest/download/<文件名>
 
 自动化能保证“搬得对”，但保证不了“该不该搬”。**发哪个版本、发布说明写什么、出现脱敏报错时那个链接能不能公开**，这些判断仍然应该留给人。这和[分阶段验收的 AI 协作开发框架](/posts/codex-claude-github-collaboration-framework/)里的思路一致：机器负责执行和检查，人负责关键节点的放行。
 
-![分仓模式的六条设计约束](imgs/03.jpg)
+![分仓模式的六条设计约束](imgs/03.webp)
 
 ---
 

@@ -56,7 +56,7 @@ jobs:
 
 仓库变量设成 `["self-hosted","windows","x64","<build-label>"]` 这样的 JSON 数组即可。换构建机时不改代码，只要新机器带同样的标签。
 
-![两台闲置电脑撑起持续集成](imgs/01.jpg)
+![两台闲置电脑撑起持续集成](imgs/01.webp)
 
 ---
 
@@ -97,7 +97,7 @@ gh api -X POST repos/<owner>/<repo>/actions/runners/registration-token --jq .tok
 
 到这里 runner 已经能在 GitHub 上显示 Idle 了。真正的问题从下一步开始。
 
-![安装构建机四步](imgs/02.jpg)
+![安装构建机四步](imgs/02.webp)
 
 ---
 
@@ -152,7 +152,7 @@ powercfg /change hibernate-timeout-ac 0   # 插电不休眠
 
 出事之前我先备份了受影响的目录、注册表导出和安装日志，事后才能说清楚发生了什么。**任何会在别人机器上写文件的自动化，都先备份再动手。**
 
-![别让流水线动机主的环境](imgs/03.jpg)
+![别让流水线动机主的环境](imgs/03.webp)
 
 ---
 
@@ -216,7 +216,7 @@ The self-hosted runner lost communication with the server.
 
 改完之后，完整的 Windows 作业（编译、打包、三种冒烟）在这台双核机器上跑了 **26.5 分钟**，一次通过。
 
-![作业全成功却被判掉线](imgs/04.jpg)
+![作业全成功却被判掉线](imgs/04.webp)
 
 ---
 
@@ -253,7 +253,7 @@ $jobs = [math]::Max(1, [math]::Min(4, [math]::Floor([math]::Min($freeRam, $freeC
 
 验证通过后，再决定旧 runner 是注销还是留作备用。
 
-![自托管构建机避坑清单](imgs/05.jpg)
+![自托管构建机避坑清单](imgs/05.webp)
 
 ---
 

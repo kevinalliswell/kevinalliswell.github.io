@@ -45,7 +45,7 @@ private-lib = { git = "https://github.com/example-org/private-lib", tag = "v1.2.
 
 ## 二、三个角色：通行证、钥匙和保险箱
 
-![CI 访问另一个私有仓库：两种令牌的权限范围](imgs/01.jpg)
+![CI 访问另一个私有仓库：两种令牌的权限范围](imgs/01.webp)
 
 整个机制里有三个角色，各管一件事。
 
@@ -86,7 +86,7 @@ gh secret set LIB_READ_TOKEN -R example-org/app-repo
 
 ## 三、一次 CI 运行里，令牌是怎么被用掉的
 
-![一次 CI 运行里令牌怎么被用掉](imgs/02.jpg)
+![一次 CI 运行里令牌怎么被用掉](imgs/02.webp)
 
 关键在于：**依赖清单和锁文件里只写不带凭据的地址，令牌只在运行时由 git 的地址改写规则补上。**
 
@@ -136,7 +136,7 @@ jobs:
 
 ## 四、构建镜像：令牌只进一步，不进镜像
 
-![BuildKit secret：令牌只进一步、不进镜像](imgs/03.jpg)
+![BuildKit secret：令牌只进一步、不进镜像](imgs/03.webp)
 
 服务端项目通常还要打 Docker 镜像，镜像构建时同样要装 `private-lib`。这里最容易犯的错，是把令牌当成普通构建参数：
 

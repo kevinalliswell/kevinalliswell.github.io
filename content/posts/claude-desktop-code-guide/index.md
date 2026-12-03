@@ -20,7 +20,7 @@ description: "按 Anthropic 官方文档，系统梳理新版 Claude 桌面应�
 2. **人可以离开电脑**：远程控制让手机接管电脑上正在跑的会话；云端项目里的线程在你合上电脑后继续工作。
 3. **产出不只是对话**：文档、设计、幻灯片、仪表盘、动态设计都可以作为成品（Artifact）直接交付；配合 `/doctor` 维护配置，用模组（Mods）扩展 Claude Code 本身。
 
-![一个任务在新版 Claude 里怎么走](imgs/01.jpg)
+![一个任务在新版 Claude 里怎么走](imgs/01.webp)
 
 ---
 
@@ -116,7 +116,7 @@ Claude Code 提供了好几种「拆开做」的方式，目的不同，选法�
 - **后台任务**窗格会列出正在运行的子代理、后台 shell 命令和动态工作流，点开能看输出。
 - 退出分屏：Cmd+Ctrl+W（Windows 为 Ctrl+Alt+W）。
 
-![一件事拆开做的六种方式](imgs/02.jpg)
+![一件事拆开做的六种方式](imgs/02.webp)
 
 ---
 
@@ -220,7 +220,7 @@ Claude Code 提供了好几种「拆开做」的方式，目的不同，选法�
 - 不想用可以关掉：设置 `"enableArtifact": false`，或环境变量 `CLAUDE_CODE_DISABLE_ARTIFACT=1`。
 - **独立的 Claude Design 站点（claude.ai/design）将于 2026 年 12 月 14 日关闭**。原有项目迁移为成品；独立站点上的聊天和评论不会迁移，公开链接会失效。`/design-sync` 上传的目标就是这个独立站点，需要留意。
 
-![Claude 能直接做出的成品](imgs/03.jpg)
+![Claude 能直接做出的成品](imgs/03.webp)
 
 > 图里第六格的模组不属于成品，它是改变 Claude Code 本身的插件，下文单独讲。
 

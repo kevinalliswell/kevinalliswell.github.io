@@ -18,7 +18,7 @@ description: "Mac 上开发、Windows 上编译运行：用远程桌面软件自
 2. **没有公网 IP、组网工具又走不通时，远程桌面软件自带的端口映射就是一条现成的隧道。** 本文用的是网易 UU 远程：在 Mac 端把本地 `2222` 映射到 Windows 的 `127.0.0.1:22`，之后 `ssh` 就像连本机一样。
 3. **通道打通只是一半，另一半是“在 SSH 里能干活”。** Windows 的 SSH 会话有不少反直觉的地方：winget 不能用，部分安装器会卡死，中文会乱码。提前知道这些，能省下大半天。
 
-![一条命令连到另一台电脑](imgs/01.jpg)
+![一条命令连到另一台电脑](imgs/01.webp)
 
 ---
 
@@ -68,7 +68,7 @@ Mac 终端 ── ssh win ──> 127.0.0.1:2222 ──(远程软件的通道)�
 
 > 注意“目标地址”的视角：它是**站在被控端看**的。映射到 Windows 自己的 sshd，目标地址就填 `127.0.0.1`，不是 Windows 的局域网 IP。
 
-![五种方案，选能跑通的那条](imgs/02.jpg)
+![五种方案，选能跑通的那条](imgs/02.webp)
 
 ---
 
@@ -108,7 +108,7 @@ powercfg /change standby-timeout-ac 0
 - 在两台机器上装好远程软件，用同一个账号登录；
 - 如果要跑中文的老程序，到“区域设置 → 管理 → 非 Unicode 程序的语言”里改成中文（简体），**不要**勾选“使用 Unicode UTF-8”的 Beta 选项，改完重启。
 
-![被控端四步开通](imgs/03.jpg)
+![被控端四步开通](imgs/03.webp)
 
 ---
 
@@ -155,7 +155,7 @@ ssh -o BatchMode=yes win 'whoami; (Get-WinSystemLocale).Name'
 
 `BatchMode=yes` 的意思是“不允许交互式输入密码”。如果这条命令能直接返回用户名，就证明走的是密钥，而且以后脚本和 Agent 都能无人值守地连上去。
 
-![控制端三步连通](imgs/04.jpg)
+![控制端三步连通](imgs/04.webp)
 
 ---
 
@@ -193,7 +193,7 @@ if ($s.Status -eq "Valid" -and $s.SignerCertificate.Subject -like "CN=Microsoft 
 
 这样做之后，Agent 就能自己完成“装环境 → 编译 → 运行 → 比对 → 修复”的循环了。我这次的老项目，从连上机器到编译通过、跑出与原程序逐字节一致的结果，几乎全部是在 SSH 里由 Agent 完成的。我做的只是在 Windows 上点了一次安装、在远程软件里加了一条规则。
 
-![命令行会话里的六个坑](imgs/05.jpg)
+![命令行会话里的六个坑](imgs/05.webp)
 
 ---
 
@@ -207,7 +207,7 @@ if ($s.Status -eq "Valid" -and $s.SignerCertificate.Subject -like "CN=Microsoft 
 - **Agent 的权限就是这个账号的权限。** 让 Agent 用管理员账号操作 Windows 很省事，但也意味着它能做任何事。我的做法是：让 Agent 把每一步命令、每一处改动都记下来，涉及口令的地方只在运行时读取、从不打印。
 - **用完就收。** 不用的时候在远程软件里关掉映射，或者从 `administrators_authorized_keys` 删掉那一行公钥，通道就彻底断了。
 
-![方便之外的安全边界](imgs/06.jpg)
+![方便之外的安全边界](imgs/06.webp)
 
 ---
 

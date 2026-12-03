@@ -48,7 +48,7 @@ description: "用 Claude Code 官方 Channels 加 Telegram 插件，把家里 Ma
 
 ### 链路拆解
 
-![一条消息的旅程](imgs/01.jpg)
+![一条消息的旅程](imgs/01.webp)
 
 整条链路是这样的：
 
@@ -127,7 +127,7 @@ screen -dmS claude-tg /bin/zsh -lc \
 
 ## 三个真实踩坑
 
-![远程遥控的三个坑](imgs/02.jpg)
+![远程遥控的三个坑](imgs/02.webp)
 
 ### 踩坑一：bot 被别的会话静默抢走
 
@@ -174,7 +174,7 @@ screen -dmS claude-tg /bin/zsh -lc \
 
 ## 安全与边界：遥控器就是钥匙
 
-![遥控器就是钥匙](imgs/03.jpg)
+![遥控器就是钥匙](imgs/03.webp)
 
 把一个能读写文件、能跑命令的 Agent 接到聊天软件上，等于把家里工位的钥匙揣进了口袋。下面几条我认为是底线：
 
