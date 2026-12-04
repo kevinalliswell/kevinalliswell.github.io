@@ -23,6 +23,12 @@
   ],
   "release_tag": "v0.7.0"
  },
+ "DEEIX-AI/cpui": {
+  "dates": [
+   "2026-12-05"
+  ],
+  "release_tag": "v0.1.3"
+ },
  "DeadInternetStudios/100x-engineer-skill": {
   "dates": [
    "2026-11-30"
@@ -180,6 +186,12 @@
    "2026-12-02"
   ],
   "release_tag": "v1.0.0"
+ },
+ "WhiteBr1ck/agy-powertools": {
+  "dates": [
+   "2026-12-05"
+  ],
+  "release_tag": "v2.19.15"
  },
  "XiaoYouChR/Ghost-Downloader-3": {
   "dates": [
@@ -595,6 +607,18 @@
   ],
   "release_tag": "v0.3.0"
  },
+ "luka0x12/Lyra": {
+  "dates": [
+   "2026-12-05"
+  ],
+  "release_tag": ""
+ },
+ "mattpocock/skills": {
+  "dates": [
+   "2026-12-05"
+  ],
+  "release_tag": "v1.3.2"
+ },
  "mdiri-ai/SoduWork": {
   "dates": [
    "2026-11-22"
@@ -795,6 +819,12 @@
    "2026-11-13"
   ],
   "release_tag": ""
+ },
+ "paperclipai/paperclip": {
+  "dates": [
+   "2026-12-05"
+  ],
+  "release_tag": "v2026.1202.0"
  },
  "pierridotite/mobile-agent-testers": {
   "dates": [
