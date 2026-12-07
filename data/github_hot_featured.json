@@ -67,6 +67,12 @@
   ],
   "release_tag": "v0.9.109"
  },
+ "HKUDS/Game-Anything": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "release_tag": ""
+ },
  "Hut-hzf/ung220z-tool": {
   "dates": [
    "2026-11-27"
@@ -630,6 +636,12 @@
   ],
   "release_tag": "v1.0.7"
  },
+ "larpcity/larp": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "release_tag": "v1.2.4"
+ },
  "leaf7684/windows-modern-media-player": {
   "dates": [
    "2026-12-01"
@@ -648,6 +660,12 @@
    "2026-12-05"
   ],
   "release_tag": ""
+ },
+ "magnitudedev/magnitude": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "release_tag": "@magnitudedev/cli@0.3.19"
  },
  "mattpocock/skills": {
   "dates": [
@@ -951,9 +969,10 @@
  },
  "thesysdev/openui": {
   "dates": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-08"
   ],
-  "release_tag": "@openuidev/devtools@0.3.2"
+  "release_tag": "@openuidev/vue-lang@1.3.0"
  },
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
@@ -968,6 +987,12 @@
    "2026-12-04"
   ],
   "release_tag": "v0.4.4"
+ },
+ "wrong-nebula/sculta": {
+  "dates": [
+   "2026-12-08"
+  ],
+  "release_tag": "v0.4.6"
  },
  "xcl-dev/xcl": {
   "dates": [
