@@ -176,6 +176,12 @@
   ],
   "release_tag": ""
  },
+ "QwinkleTee/fastsh": {
+  "dates": [
+   "2026-12-10"
+  ],
+  "release_tag": "v1.4.2"
+ },
  "R0Y00/Xbox2Windows": {
   "dates": [
    "2026-11-23"
@@ -191,6 +197,12 @@
  "RinDig/icm-architect": {
   "dates": [
    "2026-12-07"
+  ],
+  "release_tag": ""
+ },
+ "RitOnchain/awesome-claude-trading": {
+  "dates": [
+   "2026-12-10"
   ],
   "release_tag": ""
  },
@@ -586,6 +598,12 @@
   ],
   "release_tag": "v0.10.2"
  },
+ "hindsightai/hindsight": {
+  "dates": [
+   "2026-12-10"
+  ],
+  "release_tag": "v1.3.1"
+ },
  "hitkeeen/blender-ai-mcp-addon": {
   "dates": [
    "2026-11-17"
@@ -667,6 +685,12 @@
    "2026-12-02"
   ],
   "release_tag": "v0.3.0"
+ },
+ "liebridunin1973/meshmuse": {
+  "dates": [
+   "2026-12-10"
+  ],
+  "release_tag": "v1.0.0"
  },
  "luka0x12/Lyra": {
   "dates": [
@@ -934,6 +958,12 @@
    "2026-12-02"
   ],
   "release_tag": "v0.8.2"
+ },
+ "sai2fast/zword": {
+  "dates": [
+   "2026-12-10"
+  ],
+  "release_tag": "v0.2.0"
  },
  "simonw/llm": {
   "dates": [
