@@ -5,6 +5,12 @@
   ],
   "release_tag": ""
  },
+ "51bodila/quant-trading-math": {
+  "dates": [
+   "2026-12-11"
+  ],
+  "release_tag": ""
+ },
  "AFK-surf/xnulinux": {
   "dates": [
    "2026-11-25"
@@ -133,6 +139,12 @@
   ],
   "release_tag": "v0.0.4"
  },
+ "Misakago/langcore-live2d-studio": {
+  "dates": [
+   "2026-12-11"
+  ],
+  "release_tag": "v1.0.0"
+ },
  "NVIDIA/SkillEvaluator": {
   "dates": [
    "2026-11-17"
@@ -175,6 +187,12 @@
    "2026-12-03"
   ],
   "release_tag": ""
+ },
+ "PurpleDoubleD/locally-uncensored": {
+  "dates": [
+   "2026-12-11"
+  ],
+  "release_tag": "v3.1.6"
  },
  "QwinkleTee/fastsh": {
   "dates": [
@@ -667,6 +685,12 @@
   ],
   "release_tag": "v1.0.7"
  },
+ "langbot-app/LangBot": {
+  "dates": [
+   "2026-12-11"
+  ],
+  "release_tag": "v4.12.1"
+ },
  "larpcity/larp": {
   "dates": [
    "2026-12-08"
@@ -1016,6 +1040,12 @@
    "2026-12-08"
   ],
   "release_tag": "@openuidev/vue-lang@1.3.0"
+ },
+ "tiann/iDroid": {
+  "dates": [
+   "2026-12-11"
+  ],
+  "release_tag": "v0.3"
  },
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
