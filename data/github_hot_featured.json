@@ -5,6 +5,12 @@
   ],
   "release_tag": ""
  },
+ "51bodila/all-uncensored-ai": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "release_tag": ""
+ },
  "51bodila/quant-trading-math": {
   "dates": [
    "2026-12-11"
@@ -266,6 +272,12 @@
   ],
   "release_tag": "v4.5.11"
  },
+ "XiaomingX/ai-money-maker-handbook": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "release_tag": ""
+ },
  "XinaTian/MROffice": {
   "dates": [
    "2026-11-29"
@@ -307,6 +319,12 @@
    "2026-11-16"
   ],
   "release_tag": "v0.5.2"
+ },
+ "anomalyco/tear": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "release_tag": "v0.3.1"
  },
  "anthropics/claude-agent-sdk-python": {
   "dates": [
@@ -828,6 +846,12 @@
   ],
   "release_tag": "v2.4.0"
  },
+ "mksglu/context-mode": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "release_tag": "v2.2.14"
+ },
  "mvanhorn/last30days-skill": {
   "dates": [
    "2026-11-18"
@@ -1000,6 +1024,12 @@
    "2026-11-13"
   ],
   "release_tag": ""
+ },
+ "skuza-oss/vodka": {
+  "dates": [
+   "2026-12-12"
+  ],
+  "release_tag": "v0.5.5"
  },
  "stablyai/orca": {
   "dates": [
