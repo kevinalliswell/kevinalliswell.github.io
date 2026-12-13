@@ -17,6 +17,12 @@
   ],
   "release_tag": ""
  },
+ "ACE-Music/ACE-Music-V1-Flash": {
+  "dates": [
+   "2026-12-14"
+  ],
+  "release_tag": "v0.1.2"
+ },
  "AFK-surf/xnulinux": {
   "dates": [
    "2026-11-25"
@@ -459,6 +465,12 @@
   ],
   "release_tag": "v5.0.2"
  },
+ "erkamyaman/sleepytoken": {
+  "dates": [
+   "2026-12-14"
+  ],
+  "release_tag": "v1.0.4"
+ },
  "ersinkoc/phonebox": {
   "dates": [
    "2026-11-25",
@@ -709,6 +721,12 @@
   ],
   "release_tag": "v3.10.1"
  },
+ "koala73/worldmonitor": {
+  "dates": [
+   "2026-12-14"
+  ],
+  "release_tag": "v2.11.11"
+ },
  "krisgfx9/Wireless-Device-Battery-Monitor": {
   "dates": [
    "2026-11-18"
@@ -898,9 +916,10 @@
   "dates": [
    "2026-11-27",
    "2026-11-29",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-14"
   ],
-  "release_tag": "v0.82.0"
+  "release_tag": "v0.89.0"
  },
  "obra/superpowers": {
   "dates": [
@@ -994,6 +1013,12 @@
    "2026-12-05"
   ],
   "release_tag": "v2026.1202.0"
+ },
+ "petergpt/cpp-3d-styles": {
+  "dates": [
+   "2026-12-14"
+  ],
+  "release_tag": "v1.0.0"
  },
  "pierridotite/mobile-agent-testers": {
   "dates": [
