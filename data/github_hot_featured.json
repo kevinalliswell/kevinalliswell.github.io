@@ -53,6 +53,12 @@
   ],
   "release_tag": "v0.7.0"
  },
+ "BitterSecurity/Decepticon": {
+  "dates": [
+   "2026-12-16"
+  ],
+  "release_tag": "v2.2.2"
+ },
  "DEEIX-AI/cpui": {
   "dates": [
    "2026-12-05"
@@ -157,6 +163,12 @@
   ],
   "release_tag": "v0.8.3"
  },
+ "LewisOrton/tailremote": {
+  "dates": [
+   "2026-12-16"
+  ],
+  "release_tag": "v2.1.0"
+ },
  "Marvisak/VIctory": {
   "dates": [
    "2026-11-25"
@@ -199,6 +211,12 @@
    "2026-12-02"
   ],
   "release_tag": "v0.2.11"
+ },
+ "OpenMontageInc/OpenMontage": {
+  "dates": [
+   "2026-12-16"
+  ],
+  "release_tag": ""
  },
  "Pixel679-cmyk/windows-titlebar-blur-customizer": {
   "dates": [
@@ -688,6 +706,12 @@
   ],
   "release_tag": "v1.0.0"
  },
+ "horizon-rust/horizon": {
+  "dates": [
+   "2026-12-16"
+  ],
+  "release_tag": "launcher@0.2.110"
+ },
  "huamidev/GestaltX": {
   "dates": [
    "2026-11-14"
@@ -1160,6 +1184,12 @@
    "2026-12-09"
   ],
   "release_tag": "v0.1.931-beta"
+ },
+ "walidboulanouar/freefall": {
+  "dates": [
+   "2026-12-16"
+  ],
+  "release_tag": "v0.2.0"
  },
  "wrong-nebula/forma": {
   "dates": [
