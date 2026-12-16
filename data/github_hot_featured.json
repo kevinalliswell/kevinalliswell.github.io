@@ -520,6 +520,12 @@
   ],
   "release_tag": "v2.11.0"
  },
+ "future-agi/omega": {
+  "dates": [
+   "2026-12-17"
+  ],
+  "release_tag": "v1.4.1"
+ },
  "fxceless/victory-fork": {
   "dates": [
    "2026-11-26"
@@ -812,6 +818,12 @@
   ],
   "release_tag": ""
  },
+ "lymvista/DeskDive": {
+  "dates": [
+   "2026-12-17"
+  ],
+  "release_tag": "v0.2.0"
+ },
  "magnitudedev/magnitude": {
   "dates": [
    "2026-12-08"
@@ -1035,6 +1047,12 @@
   ],
   "release_tag": ""
  },
+ "openai/plugins": {
+  "dates": [
+   "2026-12-17"
+  ],
+  "release_tag": ""
+ },
  "openai/tunnel-client": {
   "dates": [
    "2026-10-24",
@@ -1092,6 +1110,12 @@
   ],
   "release_tag": "v1.150.0.1"
  },
+ "saadkamal/opensky": {
+  "dates": [
+   "2026-12-17"
+  ],
+  "release_tag": "v0.8.0"
+ },
  "sai2fast/zword": {
   "dates": [
    "2026-12-10"
@@ -1119,9 +1143,10 @@
  },
  "stablyai/orca": {
   "dates": [
-   "2026-11-16"
+   "2026-11-16",
+   "2026-12-17"
   ],
-  "release_tag": "v1.4.259"
+  "release_tag": "v1.4.312"
  },
  "storytold/craft-anything": {
   "dates": [
