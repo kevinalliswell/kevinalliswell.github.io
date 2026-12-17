@@ -19,9 +19,10 @@
  },
  "ACE-Music/ACE-Music-V1-Flash": {
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-18"
   ],
-  "release_tag": "v0.1.2"
+  "release_tag": "v0.3.1"
  },
  "AFK-surf/xnulinux": {
   "dates": [
@@ -1106,21 +1107,29 @@
  },
  "rokartur/rscode": {
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-18"
   ],
-  "release_tag": "v1.150.0.1"
+  "release_tag": "v1.151.0.3"
  },
  "saadkamal/opensky": {
   "dates": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
-  "release_tag": "v0.8.0"
+  "release_tag": "v0.9.1"
  },
  "sai2fast/zword": {
   "dates": [
    "2026-12-10"
   ],
   "release_tag": "v0.2.0"
+ },
+ "shanraisshan/claude-code-best-practice": {
+  "dates": [
+   "2026-12-18"
+  ],
+  "release_tag": ""
  },
  "simonw/llm": {
   "dates": [
@@ -1212,9 +1221,10 @@
  },
  "walidboulanouar/freefall": {
   "dates": [
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
-  "release_tag": "v0.2.0"
+  "release_tag": "v0.3.0"
  },
  "wrong-nebula/forma": {
   "dates": [
