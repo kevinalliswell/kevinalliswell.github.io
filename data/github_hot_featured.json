@@ -164,6 +164,12 @@
   ],
   "release_tag": "v0.8.3"
  },
+ "Leonxlnx/cinetic": {
+  "dates": [
+   "2026-12-19"
+  ],
+  "release_tag": "v3.0.0"
+ },
  "LewisOrton/tailremote": {
   "dates": [
    "2026-12-16"
@@ -224,6 +230,12 @@
    "2026-11-28"
   ],
   "release_tag": "v4.4.2"
+ },
+ "PopostAI/popost": {
+  "dates": [
+   "2026-12-19"
+  ],
+  "release_tag": "readme-media-20261214"
  },
  "ProjectLeonida/Leonida": {
   "dates": [
@@ -648,7 +660,6 @@
  },
  "google-gemini/gemini-skills": {
   "dates": [
-   "2026-10-19",
    "2026-10-30",
    "2026-10-31",
    "2026-11-02",
@@ -657,7 +668,8 @@
    "2026-11-06",
    "2026-11-08",
    "2026-11-11",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-12-19"
   ],
   "release_tag": ""
  },
@@ -967,6 +979,12 @@
   ],
   "release_tag": ""
  },
+ "nexu-io/opentv": {
+  "dates": [
+   "2026-12-19"
+  ],
+  "release_tag": "v0.1.4"
+ },
  "nightly-labs/openbot": {
   "dates": [
    "2026-11-27",
@@ -1195,9 +1213,10 @@
   "dates": [
    "2026-12-11",
    "2026-12-13",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-19"
   ],
-  "release_tag": "v0.8"
+  "release_tag": "v0.10"
  },
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
