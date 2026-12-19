@@ -60,6 +60,12 @@
   ],
   "release_tag": "v2.2.2"
  },
+ "Bndrwe/bob": {
+  "dates": [
+   "2026-12-20"
+  ],
+  "release_tag": "v0.1.7"
+ },
  "DEEIX-AI/cpui": {
   "dates": [
    "2026-12-05"
@@ -450,6 +456,12 @@
   ],
   "release_tag": ""
  },
+ "azakhary/humanoit": {
+  "dates": [
+   "2026-12-20"
+  ],
+  "release_tag": ""
+ },
  "backnotprop/plannotator": {
   "dates": [
    "2026-11-16"
@@ -776,6 +788,12 @@
   ],
   "release_tag": "v0.7.1"
  },
+ "jonathanmuller/NoModem": {
+  "dates": [
+   "2026-12-20"
+  ],
+  "release_tag": ""
+ },
  "kajisho5/ffmpeg-skill": {
   "dates": [
    "2026-11-17"
@@ -833,9 +851,10 @@
  },
  "lymvista/DeskDive": {
   "dates": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-20"
   ],
-  "release_tag": "v0.2.0"
+  "release_tag": "v0.4.0"
  },
  "magnitudedev/magnitude": {
   "dates": [
@@ -1164,9 +1183,10 @@
  "skuza-oss/vodka": {
   "dates": [
    "2026-12-12",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-20"
   ],
-  "release_tag": "v0.7.0"
+  "release_tag": "v0.8.1"
  },
  "stablyai/orca": {
   "dates": [
