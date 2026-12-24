@@ -1,6 +1,6 @@
 ---
 title: "Codex + Claude Code + GitHub：一套分阶段验收的 AI 协作开发框架"
-date: 2029-05-31T21:00:00+08:00
+date: 2026-05-31T21:00:00+08:00
 draft: false
 tags: ["Codex", "Claude Code", "GitHub", "AI 协作", "开发流程", "分支管理"]
 categories: ["技术"]
