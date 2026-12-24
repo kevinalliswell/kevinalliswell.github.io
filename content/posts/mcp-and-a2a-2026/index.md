@@ -129,7 +129,7 @@ Mcp-Name: search
 | HTTP+SSE 传输 | 旧的远程传输方式 | Streamable HTTP |
 | 动态客户端注册（DCR） | OAuth 客户端自动注册 | Client ID Metadata Documents（CIMD） |
 
-HTTP+SSE 是例外，两处官方说法不一致：[弃用登记页](https://modelcontextprotocol.io/specification/2026-07-28/deprecated)写的最早可移除时间是 SEP-2596（生命周期政策提案）定稿后三个月，发布文则说有一年的过渡期。还在用的应尽早迁移。
+HTTP+SSE 是例外，两处官方说法口径不同：[弃用登记页](https://modelcontextprotocol.io/specification/2026-07-28/deprecated)写的最早可移除时间是 SEP-2596（生命周期政策提案）定稿后三个月，发布文则说有一年的过渡期。还在用的应尽早迁移。
 
 DCR 目前仍可用于兼容不支持 CIMD 的授权服务器，发布文说会在未来某个版本移除。授权部分还收紧了一处：client 收到授权响应里的 `iss`（签发方标识）时，兑换授权码前必须校验。
 
