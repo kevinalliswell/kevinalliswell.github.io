@@ -2,7 +2,7 @@
 title: "GitHub Actions 安全加固清单：默认值变了，旧工作流要重查一遍"
 date: 2026-12-24T23:09:50+08:00
 draft: false
-tags: ["GitHubActions", "GitHub", "工程实践", "教程", "安全"]
+tags: ["GitHub Actions", "GitHub", "工程实践", "教程", "安全"]
 categories: ["技术"]
 author: "Kevin"
 description: "按触发器、令牌、脚本注入、第三方 action、缓存与 runner 五道关检查工作流，附 2026 年几项默认值变化和一份可照抄的清单。"
@@ -38,7 +38,7 @@ description: "按触发器、令牌、脚本注入、第三方 action、缓存�
 
 复盘特别指出：没有 npm 令牌被盗，发版工作流本身也没被改；三个弱点缺了任何一个，这次攻击都不成立。这正是要按“关”来检查的原因：每一关单独看都像小问题，串起来才致命。
 
-![一条攻击链穿过三道边界](imgs/01.jpg)
+![一条攻击链穿过三道边界](imgs/01.webp)
 
 ---
 
@@ -80,7 +80,7 @@ jobs:
 
 **这一关要做的**：搜一遍 `pull_request_target` 和 `workflow_run`。能换成 `pull_request` 就换；确实要留，就保证 PR 带来的内容只当数据读，绝不执行。
 
-![这个触发器该不该用](imgs/02.jpg)
+![这个触发器该不该用](imgs/02.webp)
 
 ---
 
@@ -119,7 +119,7 @@ jobs:
 
 跨仓库读私有依赖时该用哪种令牌，我在[CI 怎么安全地读另一个私有仓库](/posts/github-token-private-dependency-ci/)里单独写过；发版要写另一个仓库的情形，见[源码私有、安装包公开](/posts/private-source-public-releases/)。
 
-![权限给宽与给窄](imgs/03.jpg)
+![权限给宽与给窄](imgs/03.webp)
 
 ---
 
@@ -180,7 +180,7 @@ gh actions-lock .github/workflows/ci.yml     # 或只接入一个
 
 公告写的适用范围包括 Free、Team 和 Enterprise Cloud；操作文档页头的适用范围只标了 Enterprise Cloud。两处写法不一致，以你仓库里实际能否使用为准。更新可以交给 Dependabot，它会在同一个 PR 里同步锁文件。
 
-![三种引用方式](imgs/04.jpg)
+![三种引用方式](imgs/04.webp)
 
 ---
 
@@ -200,7 +200,7 @@ GitHub 在 [2026-06-26 调整了默认值](https://github.blog/changelog/2026-06
 
 runner 是同一个问题的硬件版。GitHub 托管的 runner 每次是干净的临时虚拟机，自托管的没有这个保证，可能被一次恶意运行长期控制。[官方建议](https://docs.github.com/en/actions/reference/security/secure-use)是公开仓库几乎永远不要用自托管 runner；私有仓库也要谨慎，因为能 fork 并提 PR 的人同样够得着它。即时注册、只跑一个 job 的 JIT runner 有帮助，但复用同一台硬件仍可能残留信息。自托管的搭建和踩坑见[把闲置电脑变成构建机](/posts/self-hosted-runner-windows-build/)。
 
-![缓存与 runner 的边界](imgs/05.jpg)
+![缓存与 runner 的边界](imgs/05.webp)
 
 ---
 
@@ -233,7 +233,7 @@ runner 是同一个问题的硬件版。GitHub 托管的 runner 每次是干净�
 
 **清单过完也不等于安全。** 它管不了上游依赖自带的恶意代码，也管不了维护者账号被盗。它做的是缩小出事时能波及的范围。
 
-![加固清单的五道关](imgs/06.jpg)
+![加固清单的五道关](imgs/06.webp)
 
 ---
 
