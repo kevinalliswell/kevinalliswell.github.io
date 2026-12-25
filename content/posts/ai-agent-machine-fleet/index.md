@@ -2,7 +2,7 @@
 title: "从一台到一群：把几台电脑交给 AI Agent 统一指挥，能做哪些事"
 date: 2026-12-03T17:04:09+08:00
 draft: false
-tags: ["AI", "AIAgent", "SSH", "Tailscale", "MCP", "GitHubActions"]
+tags: ["AI", "AI Agent", "SSH", "Tailscale", "MCP", "GitHub Actions"]
 categories: ["技术"]
 author: "Kevin"
 description: "几台电脑用虚拟局域网连起来、再交给一个 AI Agent 指挥，会变成一支随叫随到的小机群。本文梳理当前主流做法，并给出九个可落地的应用场景和安全边界。"

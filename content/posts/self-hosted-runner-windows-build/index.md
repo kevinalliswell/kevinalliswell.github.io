@@ -2,7 +2,7 @@
 title: "把闲置电脑变成构建机：GitHub Actions 自托管 Windows Runner 实战与七个坑"
 date: 2026-12-01T09:01:10+08:00
 draft: false
-tags: ["GitHubActions", "工程实践", "自动化", "教程", "Windows"]
+tags: ["GitHub Actions", "工程实践", "自动化", "教程", "Windows"]
 categories: ["技术"]
 author: "Kevin"
 description: "用一台闲置的 Windows 电脑加一台 Mac，给 Tauri 桌面应用搭自托管 CI：怎么装、怎么跑，以及七个真实踩过的坑和对应解法。"
