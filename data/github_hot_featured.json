@@ -354,6 +354,12 @@
   ],
   "release_tag": "v0.4.0"
  },
+ "Thysrael/Horizon": {
+  "dates": [
+   "2026-12-26"
+  ],
+  "release_tag": "v2.0.0"
+ },
  "Tracer-Cloud/opensre": {
   "dates": [
    "2026-12-04"
@@ -404,7 +410,8 @@
  },
  "affaan-m/ECC": {
   "dates": [
-   "2026-11-19"
+   "2026-11-19",
+   "2026-12-26"
   ],
   "release_tag": "v2.2.3"
  },
@@ -422,9 +429,10 @@
  },
  "alibaba/open-code-review": {
   "dates": [
-   "2026-11-15"
+   "2026-11-15",
+   "2026-12-26"
   ],
-  "release_tag": "v1.13.9"
+  "release_tag": "v1.15.2"
  },
  "anefzaoui/misterdownloadmanager": {
   "dates": [
@@ -620,6 +628,12 @@
    "2026-11-20"
   ],
   "release_tag": "v2.11.0"
+ },
+ "fursonek/smooth": {
+  "dates": [
+   "2026-12-26"
+  ],
+  "release_tag": "v0.5.0"
  },
  "future-agi/omega": {
   "dates": [
@@ -1403,6 +1417,12 @@
    "2026-12-09"
   ],
   "release_tag": "v0.2.0"
+ },
+ "yetone/alma": {
+  "dates": [
+   "2026-12-26"
+  ],
+  "release_tag": ""
  },
  "yetone/magpie": {
   "dates": [
