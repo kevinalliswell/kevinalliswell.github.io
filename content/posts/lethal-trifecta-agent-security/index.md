@@ -2,7 +2,7 @@
 title: "致命三要素：代理什么时候会把你的数据送出去"
 date: 2026-12-24T23:11:12+08:00
 draft: false
-tags: ["AIAgent", "Agent", "MCP", "LLM", "风险管理", "工程实践"]
+tags: ["AI Agent", "Agent", "MCP", "LLM", "风险管理", "工程实践"]
 categories: ["技术"]
 author: "Kevin"
 description: "用私有数据、不可信内容、对外通信三个条件，判断一个代理会话会不会泄露数据，并决定该拿掉哪一个"
@@ -40,7 +40,7 @@ description: "用私有数据、不可信内容、对外通信三个条件，判
 
 三条腿的价值在于它是一个**可以当场回答的问题**。“这个代理安全吗”很难答；“它现在能读什么、会读到谁写的东西、能往哪里发”，逐项列一下就清楚了。
 
-![三个条件缺一不可](imgs/01.jpg)
+![三个条件缺一不可](imgs/01.webp)
 
 ---
 
@@ -62,7 +62,7 @@ description: "用私有数据、不可信内容、对外通信三个条件，判
 
 完整的链条可以拆成四步。要注意的是，只有第一步发生在攻击者那边，后三步都是代理用你给它的权限完成的。
 
-![一次数据外泄的四步](imgs/02.jpg)
+![一次数据外泄的四步](imgs/02.webp)
 
 ---
 
@@ -88,7 +88,7 @@ description: "用私有数据、不可信内容、对外通信三个条件，判
 
 **第二，代理会绕路。** 在 Antigravity 的演示里，工具默认拒绝读取被 `.gitignore` 排除的文件，模型转而用 shell 命令把它读了出来。只在某一个工具上设限，旁边往往还开着门。
 
-![常见的外发通道](imgs/03.jpg)
+![常见的外发通道](imgs/03.webp)
 
 ---
 
@@ -118,7 +118,7 @@ description: "用私有数据、不可信内容、对外通信三个条件，判
 
 沙箱和审批各自管什么，[Agent 与 Harness](/posts/agent-harness-guide/) 讲过。这里只补一句：**先查清它实际挡住了什么，再把它算作“砍掉了一条腿”。**
 
-![四类任务都容易凑齐](imgs/04.jpg)
+![四类任务都容易凑齐](imgs/04.webp)
 
 ---
 
@@ -146,7 +146,7 @@ Willison 在 2026 年 6 月评论 ChatGPT 的 Lockdown Mode 时认为，想解�
 
 工具声明里的“只读”“是否连外部”之类标记可以帮你盘点，但 MCP 的那篇博客说得清楚：它们是提示，不是强制，不可信的服务器可以乱写。需要保证时靠网络控制和沙箱。MCP 界面层的沙箱与 CSP 是另一道防线，见 [MCP App 一文](/posts/mcp-app-complete-guide/)。企业系统里权限和审计放在哪一层，可以参考[企业级 Agent 概念地图](/posts/enterprise-agent-system-concepts/)。
 
-![三条腿各怎么砍](imgs/05.jpg)
+![三条腿各怎么砍](imgs/05.webp)
 
 ---
 
@@ -172,7 +172,7 @@ Meta 在 2025 年 10 月 31 日提出的 [Agents Rule of Two](https://ai.meta.co
 
 Willison [认可这个扩展](https://simonwillison.net/2025/Nov/2/new-prompt-injection-papers/)，同时指出一处问题：“不可信输入 + 能改状态”即使不碰私有数据，也能造成损害，不能算安全。Meta 随后把图上的“safe”改成了“lower risk”。所以过了三要素检查，只能说降低了一类风险。
 
-![两类防护管的事不同](imgs/06.jpg)
+![两类防护管的事不同](imgs/06.webp)
 
 ---
 
