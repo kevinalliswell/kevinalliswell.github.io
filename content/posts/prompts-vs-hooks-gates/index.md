@@ -1,6 +1,6 @@
 ---
 title: "提示词是请求，钩子才是规定：哪些规则该交给机器强制"
-date: 2026-12-24T23:02:33+08:00
+date: 2026-12-25T19:01:58+08:00
 draft: false
 tags: ["AI Agent", "Claude Code", "Harness", "工程实践", "自动化", "提示词"]
 categories: ["技术"]

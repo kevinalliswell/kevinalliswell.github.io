@@ -1,6 +1,6 @@
 ---
 title: "一个 issue 标题怎样变成一次 npm 发版：Clinejection 复盘"
-date: 2026-12-24T23:00:33+08:00
+date: 2026-12-25T18:59:58+08:00
 draft: false
 tags: ["AI Agent", "工程实践", "GitHub Actions", "安全", "自动化"]
 categories: ["技术"]
