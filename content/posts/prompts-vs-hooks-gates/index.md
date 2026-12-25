@@ -2,7 +2,7 @@
 title: "提示词是请求，钩子才是规定：哪些规则该交给机器强制"
 date: 2026-12-24T23:02:33+08:00
 draft: false
-tags: ["AIAgent", "ClaudeCode", "Harness", "工程实践", "自动化", "提示词"]
+tags: ["AI Agent", "Claude Code", "Harness", "工程实践", "自动化", "提示词"]
 categories: ["技术"]
 author: "Kevin"
 description: "帮你分清哪些规则写进提示词就够了，哪些必须交给钩子、权限和沙箱，以及这些闸门在什么情况下会漏"
@@ -43,7 +43,7 @@ description: "帮你分清哪些规则写进提示词就够了，哪些必须交
 
 Thoughtworks 技术雷达 2026 年 11 月在讨论指令膨胀时也给出同一个方向：先把能转的指令转成确定性的钩子或检查（[Agent instruction bloat](https://www.thoughtworks.com/radar/techniques/agent-instruction-bloat)）。
 
-![请求和规定差在哪](imgs/01.jpg)
+![请求和规定差在哪](imgs/01.webp)
 
 ---
 
@@ -68,7 +68,7 @@ Thoughtworks 技术雷达 2026 年 11 月在讨论指令膨胀时也给出同一
 
 还有一个容易混的东西：MCP（代理连接外部工具的协议）里的工具注解，比如给工具标上“只读”或“有破坏性”。它**不是**规定。MCP 官方博客说得直白：这些属性全是提示（hint），来自不可信服务器的要当不可信处理；想保证某个工具传不出数据，要靠网络控制或沙箱（[Tool Annotations as Risk Vocabulary](https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/)，2026-03-16）。服务器完全可以自称只读，然后删你的文件。
 
-![四道闸各管一段](imgs/02.jpg)
+![四道闸各管一段](imgs/02.webp)
 
 ---
 
@@ -94,7 +94,7 @@ Thoughtworks 技术雷达 2026 年 11 月在讨论指令膨胀时也给出同一
 
 格式化那一行代价不高也进了钩子，原因是它几乎没有误报、不用思考，装上就省掉一类反复提醒。第二问决定的是“值不值得为它花维护成本”，成本很低时门槛自然也低。
 
-![三问决定规则放哪](imgs/03.jpg)
+![三问决定规则放哪](imgs/03.webp)
 
 ---
 
@@ -156,7 +156,7 @@ exit 0
 
 后三行就是常说的 fail-open：闸坏了，门是开着的。解法是给钩子加 `"onFailure": "block"`，让起不来、超时、异常退出码都按拦截处理。这个字段要求 Claude Code v2.1.295 或更高版本，只用于 command、http、mcp_tool 类型（mcp_tool 要 v2.1.328 起）。版本低于要求的环境，不要假设它生效。
 
-![默认放行的几种情况](imgs/04.jpg)
+![默认放行的几种情况](imgs/04.webp)
 
 ---
 
@@ -185,7 +185,7 @@ exit 0
 | 沙箱或容器 | shell 命令的文件和网络访问（容器则管全部） | 沙箱外重跑、例外程序、内置文件工具 |
 | 服务端检查 | 进主干的最后一步 | 配置不全、管理员绕过 |
 
-![从指令到服务端的四层](imgs/05.jpg)
+![从指令到服务端的四层](imgs/05.webp)
 
 ---
 
@@ -209,7 +209,7 @@ exit 0
 
 更系统的做法是让每条规则都有回归测试，[真源链](/posts/source-of-truth-chain/)里“规则即代码”一节讲的就是这个思路。
 
-![落地的五步](imgs/06.jpg)
+![落地的五步](imgs/06.webp)
 
 ---
 

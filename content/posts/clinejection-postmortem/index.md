@@ -2,7 +2,7 @@
 title: "一个 issue 标题怎样变成一次 npm 发版：Clinejection 复盘"
 date: 2026-12-24T23:00:33+08:00
 draft: false
-tags: ["AIAgent", "工程实践", "GitHubActions", "安全", "自动化"]
+tags: ["AI Agent", "工程实践", "GitHub Actions", "安全", "自动化"]
 categories: ["技术"]
 author: "Kevin"
 description: "按官方通报和研究者原文复盘 Clinejection：提示注入、缓存投毒、凭据轮换失误怎样串成一次未授权发版，以及今天该怎么查自己的 CI。"
@@ -46,7 +46,7 @@ Cline 是一个开源的 AI 编程工具。2025 年 12 月 21 日，维护者加
 
 2 月 17 日太平洋时间凌晨 3:26，未授权版本上线。上午 11:23，Cline 发布修正版 2.4.0；11:30 把 2.3.0 标记为弃用。暴露窗口约 8 小时（见[安全通告 GHSA-9ppg-jx86-fqw7](https://github.com/cline/cline/security/advisories/GHSA-9ppg-jx86-fqw7)）。
 
-![从上线到被利用的时间线](imgs/01.jpg)
+![从上线到被利用的时间线](imgs/01.webp)
 
 ---
 
@@ -68,7 +68,7 @@ Adnan 在 Cline 仓库的镜像上用自己的 API key 做了复现。他写道�
 
 顺带一提，GitHub 文档建议用中间环境变量来处理脚本注入，避免外部文本被拼进 shell 命令（见[安全使用参考](https://docs.github.com/en/actions/reference/security/secure-use)）。这对 shell 有效，对代理却不够：不管文本从哪个通道进来，模型读到的仍是同一句话。
 
-![任何人都能开口，代理能动手](imgs/02.jpg)
+![任何人都能开口，代理能动手](imgs/02.webp)
 
 ---
 
@@ -98,7 +98,7 @@ Adnan 在 Cline 仓库的镜像上用自己的 API key 做了复现。他写道�
 
 有人会说：每夜版的密钥和正式版是分开的，偷到也只影响每夜版。Adnan 的分析是分不开：VS Code Marketplace 和 OpenVSX 的令牌绑定的是发布者而不是单个扩展；Cline 的 npm 每夜版和正式版又是同一个包。名字叫 nightly 的密钥，能力上等于正式密钥。
 
-![攻击链的五步](imgs/03.jpg)
+![攻击链的五步](imgs/03.webp)
 
 ---
 
@@ -120,7 +120,7 @@ Adnan 在 Cline 仓库的镜像上用自己的 API key 做了复现。他写道�
 | 轮换凭据 | 删错令牌，只看页面确认 | 拿旧凭据实际试一次，应当失败 |
 | 对待异常 | CI 里的怪失败被绕过 | 发版链路上的无法解释的失败，先停下来查 |
 
-![三个流程上的缺口](imgs/04.jpg)
+![三个流程上的缺口](imgs/04.webp)
 
 ---
 
@@ -147,7 +147,7 @@ Adnan 在 Cline 仓库的镜像上用自己的 API key 做了复现。他写道�
 
 Adnan 特别说明，他没有在 Cline 的仓库上做过公开测试。Cline 的复盘描述了缓存投毒这条可行路径，但只说第三方使用了“仍然有效的令牌”，没有逐步还原令牌是怎么被拿走的。所以标题里的“变成”，应理解为一条被确认可行、且有迹象表明被利用过的路径，不是每一步都有日志为证。
 
-![证据强度分开看](imgs/05.jpg)
+![证据强度分开看](imgs/05.webp)
 
 ---
 
@@ -166,7 +166,7 @@ Cline 自己的处置是：删掉 AI 分类工作流；发版类工作流不再�
 
 claude-code-action 当前的[安全文档](https://raw.githubusercontent.com/anthropics/claude-code-action/main/docs/security.md)也把 `allowed_non_write_users` 标为重大安全风险。它说明在启用该选项时会尽力从子进程环境里清除部分机密，同时写明这只能降低、不能消除提示注入风险。
 
-![当时与现在](imgs/06.jpg)
+![当时与现在](imgs/06.webp)
 
 ---
 
