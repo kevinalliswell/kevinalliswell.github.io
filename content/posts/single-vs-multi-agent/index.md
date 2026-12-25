@@ -2,7 +2,7 @@
 title: "一个代理还是一群代理：什么时候才值得拆"
 date: 2026-12-24T23:11:50+08:00
 draft: false
-tags: ["AI Agent", "AI协作", "工程实践", "决策", "LLM"]
+tags: ["AI Agent", "AI 协作", "工程实践", "决策", "LLM"]
 categories: ["技术"]
 author: "Kevin"
 description: "用三个问题判断一个任务该交给单个代理还是拆给多个：有没有顺序依赖、写操作能否收在一处、上下文能否切干净"
