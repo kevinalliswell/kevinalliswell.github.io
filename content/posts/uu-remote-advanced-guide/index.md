@@ -2,7 +2,7 @@
 title: "UU 远程进阶指南：四个免费功能，把远程桌面变成 AI Agent 的隧道"
 date: 2026-12-10T13:28:34+08:00
 draft: false
-tags: ["教程", "SSH", "AIAgent", "ClaudeCode", "远程访问"]
+tags: ["教程", "SSH", "AI Agent", "Claude Code", "远程访问"]
 categories: ["技术"]
 author: "Kevin"
 description: "远程管理 AI Agent 不需要看画面。本文用 UU 远程免费版的端口映射、SSH 动态转发、Linux 跳板机和自带终端会话四个功能，一步步搭出省流量、低延迟、可在手机上接管的远程工作流，每一步都给出命令和验证方法。"

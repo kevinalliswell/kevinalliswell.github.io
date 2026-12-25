@@ -2,7 +2,7 @@
 title: "CI 怎么安全地读另一个私有仓库：细粒度令牌、仓库密钥与构建密钥"
 date: 2026-11-27T20:24:55+08:00
 draft: false
-tags: ["工程实践", "自动化", "教程", "GitHubActions", "安全"]
+tags: ["工程实践", "自动化", "教程", "GitHub Actions", "安全"]
 categories: ["技术"]
 author: "Kevin"
 description: "核心代码放在一个私有仓库里，被多个项目按版本引用。这时 CI 要怎么拿到它？本文讲清细粒度个人访问令牌、Actions 仓库密钥和 Docker BuildKit secret 三者如何配合，以及几个常见场景的做法和坑。"

@@ -2,7 +2,7 @@
 title: "Orca 里的 Bots 和 Projects：一个放代码，一个管事情"
 date: 2026-12-23T22:24:00+08:00
 draft: false
-tags: ["教程", "AI", "AIAgent", "Orca", "工程实践", "效率工具"]
+tags: ["教程", "AI", "AI Agent", "Orca", "工程实践", "效率工具"]
 categories: ["技术"]
 author: "Kevin"
 description: "Orca 里 Projects 和 Bots 都能跑 agent，很容易混。本文讲清两者各装什么、谁来启动、能活多久，怎么配合完成一次从拍板到 PR 的协作，以及什么时候根本不必建 bot。"

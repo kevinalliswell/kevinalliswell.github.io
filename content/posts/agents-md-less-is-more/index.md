@@ -2,7 +2,7 @@
 title: "给 AGENTS.md / CLAUDE.md 做减法：指令不是写得越多越好"
 date: 2026-12-24T23:01:49+08:00
 draft: false
-tags: ["教程", "AIAgent", "ClaudeCode", "Codex", "Harness", "工程实践"]
+tags: ["教程", "AI Agent", "Claude Code", "Codex", "Harness", "工程实践"]
 categories: ["技术"]
 author: "Kevin"
 description: "据研究论文和官方文档整理：指令文件里该留什么、删什么、删下来放哪里，以及怎么验证改动真的有用。"

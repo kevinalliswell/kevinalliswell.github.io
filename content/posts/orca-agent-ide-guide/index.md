@@ -2,7 +2,7 @@
 title: "Orca 完全使用指南：把 Claude Code、Codex 放进同一个并行编排台"
 date: 2026-12-10T09:23:13+08:00
 draft: false
-tags: ["教程", "AI", "AIAgent", "ClaudeCode", "Codex", "Orca"]
+tags: ["教程", "AI", "AI Agent", "Claude Code", "Codex", "Orca"]
 categories: ["技术"]
 author: "Kevin"
 description: "Orca 是一个开源的 agent IDE：每个任务一个 git worktree、一个 agent、一个浏览器。本文讲清它的概念模型、上手步骤、审阅合并流程、CLI 与远程运行，以及什么场景值得用、什么场景不必用。"
