@@ -79,7 +79,7 @@ gh run list -R "$REPO" --limit 30 --status completed \
   --json databaseId -q '.[].databaseId' |
 while read -r id; do
   # 三列依次是：排队秒数、实跑秒数、任务名；被跳过的任务不算
-  gh api "repos/$REPO/actions/runs/$id/jobs" --jq '
+  gh api --paginate "repos/$REPO/actions/runs/$id/jobs" --jq '
     .jobs[]
     | select(.conclusion != "skipped" and .started_at != null and .completed_at != null)
     | [((.started_at   | fromdate) - (.created_at | fromdate)),
