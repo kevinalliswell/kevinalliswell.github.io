@@ -64,7 +64,7 @@ Boris 在 2026 年 12 月 23 日的[长帖](https://x.com/bcherny/status/2135821
 每周一，从上周的客户反馈里挑出最该解决的 3 件事，写成一页周报。
 读者：老板，三分钟内要看完，看完能决定先做哪件。
 每件事附一句客户原话、来源编号和反馈条数。
-不出现客户名称。材料不够 3 件就如实说，不要凑数。
+不出现客户名称。材料不够 3 件就少写，并注明“材料不足”，不要凑数。
 ```
 
 后一版没有教它怎么做，只写清了五件事：**给谁看、看完要做什么、交什么东西、什么算合格、什么情况下停。**
@@ -171,8 +171,8 @@ if not week:
     sys.exit("缺少起止日期")
 start, end = week.groups()
 items = re.split(r"^## ", text, flags=re.M)[1:]
-if len(items) != 3:
-    errors.append(f"应有 3 件事，现在是 {len(items)} 件")
+if len(items) > 3 or (len(items) < 3 and "材料不足" not in text):
+    errors.append(f"应有 3 件事，现在是 {len(items)} 件；不够就写明“材料不足”")
 
 for item in items:
     title = item.splitlines()[0]
