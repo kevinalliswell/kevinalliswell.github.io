@@ -1,6 +1,6 @@
 ---
 title: "让代理自己证明做完了：把“完成”写成能验的东西"
-date: 2026-12-24T23:03:15+08:00
+date: 2026-12-26T19:01:33+08:00
 draft: false
 tags: ["AI Agent", "Claude Code", "工程实践", "教程", "Harness"]
 categories: ["技术"]
