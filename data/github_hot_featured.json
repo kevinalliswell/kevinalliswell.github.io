@@ -149,6 +149,12 @@
   ],
   "release_tag": "v0.1.21"
  },
+ "HeyPuter/everything": {
+  "dates": [
+   "2026-12-28"
+  ],
+  "release_tag": ""
+ },
  "Hut-hzf/ung220z-tool": {
   "dates": [
    "2026-11-27"
@@ -270,6 +276,12 @@
   ],
   "release_tag": ""
  },
+ "Panniantong/Agent-Reach": {
+  "dates": [
+   "2026-12-28"
+  ],
+  "release_tag": "v1.6.3"
+ },
  "Pixel679-cmyk/windows-titlebar-blur-customizer": {
   "dates": [
    "2026-11-28"
@@ -371,6 +383,12 @@
    "2026-12-04"
   ],
   "release_tag": "v0.1.2026.12.3"
+ },
+ "User-fpj/-NSFW-AI-Image-Video-Generator": {
+  "dates": [
+   "2026-12-28"
+  ],
+  "release_tag": ""
  },
  "VoltAgent/awesome-design-md": {
   "dates": [
@@ -1288,6 +1306,12 @@
   ],
   "release_tag": "v1.151.0.3"
  },
+ "rysana-os/ftlc": {
+  "dates": [
+   "2026-12-28"
+  ],
+  "release_tag": "0.4.28"
+ },
  "saadkamal/opensky": {
   "dates": [
    "2026-12-17",
@@ -1300,6 +1324,12 @@
    "2026-12-10"
   ],
   "release_tag": "v0.2.0"
+ },
+ "sergebulaev/linkedin-skills": {
+  "dates": [
+   "2026-12-28"
+  ],
+  "release_tag": "v1.1.33"
  },
  "shanraisshan/claude-code-best-practice": {
   "dates": [
