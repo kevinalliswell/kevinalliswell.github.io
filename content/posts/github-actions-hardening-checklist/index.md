@@ -1,6 +1,6 @@
 ---
 title: "GitHub Actions 安全加固清单：默认值变了，旧工作流要重查一遍"
-date: 2026-12-24T23:09:50+08:00
+date: 2026-12-28T18:59:40+08:00
 draft: false
 tags: ["GitHub Actions", "GitHub", "工程实践", "教程", "安全"]
 categories: ["技术"]
