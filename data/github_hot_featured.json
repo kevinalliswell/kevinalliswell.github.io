@@ -464,6 +464,12 @@
   ],
   "release_tag": "v1.15.2"
  },
+ "andrew-babo/gflow4ai": {
+  "dates": [
+   "2026-12-30"
+  ],
+  "release_tag": ""
+ },
  "anefzaoui/misterdownloadmanager": {
   "dates": [
    "2026-11-16"
@@ -671,6 +677,12 @@
   ],
   "release_tag": "v0.10.1"
  },
+ "everettjf/PocketNT": {
+  "dates": [
+   "2026-12-30"
+  ],
+  "release_tag": "v0.2.13"
+ },
  "firecrawl/firecrawl": {
   "dates": [
    "2026-11-20"
@@ -680,9 +692,10 @@
  "fursonek/smooth": {
   "dates": [
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-30"
   ],
-  "release_tag": "v0.6.0"
+  "release_tag": "v0.7.1"
  },
  "future-agi/future-agi": {
   "dates": [
@@ -1468,9 +1481,10 @@
  "walidboulanouar/freefall": {
   "dates": [
    "2026-12-16",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-30"
   ],
-  "release_tag": "v0.3.0"
+  "release_tag": "v0.4.0"
  },
  "wrong-nebula/forma": {
   "dates": [
@@ -1509,6 +1523,12 @@
    "2026-11-28"
   ],
   "release_tag": "v0.1.4985"
+ },
+ "zhinea/tinydroid": {
+  "dates": [
+   "2026-12-30"
+  ],
+  "release_tag": "v0.11.5"
  },
  "zhouxiaoka/autoclip": {
   "dates": [
