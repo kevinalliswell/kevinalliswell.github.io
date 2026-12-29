@@ -1,6 +1,6 @@
 ---
 title: "代理删库之后：从 Railway 的公开说明看四道防线"
-date: 2026-12-24T23:10:24+08:00
+date: 2026-12-29T18:59:31+08:00
 draft: false
 tags: ["AI Agent", "工程实践", "风险管理", "Harness", "自动化"]
 categories: ["技术"]
