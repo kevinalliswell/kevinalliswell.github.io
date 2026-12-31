@@ -620,9 +620,10 @@
  },
  "cheaper-inference/OmniRoute": {
   "dates": [
-   "2026-11-20"
+   "2026-11-20",
+   "2027-01-01"
   ],
-  "release_tag": "v3.8.54"
+  "release_tag": "v3.8.56"
  },
  "cloudflare/security-audit-skill": {
   "dates": [
@@ -704,7 +705,8 @@
  },
  "firecrawl/firecrawl": {
   "dates": [
-   "2026-11-20"
+   "2026-11-20",
+   "2027-01-01"
   ],
   "release_tag": "v2.11.0"
  },
@@ -1319,6 +1321,12 @@
   ],
   "release_tag": "v1.0.0"
  },
+ "physicsdolphin/nv-uefi-unlocker": {
+  "dates": [
+   "2027-01-01"
+  ],
+  "release_tag": "v2.2.1"
+ },
  "pierridotite/mobile-agent-testers": {
   "dates": [
    "2026-11-26"
@@ -1473,9 +1481,10 @@
    "2026-12-13",
    "2026-12-15",
    "2026-12-19",
-   "2026-12-23"
+   "2026-12-23",
+   "2027-01-01"
   ],
-  "release_tag": "v0.12.0"
+  "release_tag": "v0.15.1"
  },
  "trustno1-coder/VIctory-NVIDIA": {
   "dates": [
@@ -1540,9 +1549,10 @@
  },
  "yetone/magpie": {
   "dates": [
-   "2026-11-28"
+   "2026-11-28",
+   "2027-01-01"
   ],
-  "release_tag": "v0.1.4985"
+  "release_tag": "v0.1.8172"
  },
  "zhinea/tinydroid": {
   "dates": [
