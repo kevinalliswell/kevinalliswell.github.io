@@ -1,6 +1,6 @@
 ---
 title: "2026 预言对账单：跨年时立下的 AI 预测，兑现了多少"
-date: 2026-12-24T23:11:57+08:00
+date: 2026-12-31T19:00:03+08:00
 draft: false
 tags: ["AI", "认知", "决策", "方法论", "不确定性"]
 categories: ["思考"]
@@ -18,7 +18,7 @@ description: "把几份跨年时发布的 AI 预测拿到年底对账，看哪�
 2. **关于“世界会怎么反应”的预测更容易落空**：股市没有按剧本涨，剧本里的大规模抗议没有发生；反弹确实来了，但走的是另一条路。
 3. **很多条目现在只能记“未定”或“没法判”**：有的年份还没走完，有的我没查到足够材料，记“未定”；有的从一开始就没有可检验的判据，记“没法判”。
 
-需要先声明：这不是一次抽样调查。我挑的是能找到原文、能找到判据的预言，样本很小，不能用来给任何一位预测者排名。对账截至 2026-12-24，下面的判定都以那一天能看到的为准。
+需要先声明：这不是一次抽样调查。我挑的是能找到原文、能找到判据的预言，样本很小，不能用来给任何一位预测者排名。对账截至 2026-12-24，下面的判定都以那一天能看到的为准，只有数学证明那一条在 12 月 31 日补查过。
 
 ---
 
@@ -80,7 +80,7 @@ MIT Technology Review 年初押的一条是，大语言模型会做出一项重�
 
 同一篇报道还给了两个旁证：从 2026 年夏天开始，大语言模型已被用来在数学的多个领域得到证明结果；另一支团队到 8 月 22 日拿到了一份经 Lean 验证的 Euler 方程证明。
 
-我记**兑现**，理由是预测说的是“重要发现”，不要求“模型独立完成”。要注意证据停在 2026-09-08 这篇报道，之后的审视进展我这次没有查。如果后续推翻了证明，这一格要改。
+我记**兑现**，理由是预测说的是“重要发现”，不要求“模型独立完成”。审视还没有结束。12 月 31 日补查时，设立这个奖的克雷数学研究所在 [9 月 11 日的声明](https://www.claymath.org/news/navier-stokes-announcement/)里用的词是“看起来已经解决”，并说评定过程有意不赶时间；[12 月 23 日的更新](https://www.claymath.org/news/millennium-prize-problems-update-2/)仍把它称作“主张”，没有宣布认可。另有一篇 [10 月的预印本](https://arxiv.org/abs/2610.08144)提出质疑，认为那份 Lean 证明和文字版证明对不上。如果后续推翻了证明，这一格要改。
 
 ![能力类三条对账](imgs/02.webp)
 
@@ -226,6 +226,9 @@ Marcus 的“2026 年不会有 AGI”是个好例子：大概很多人直觉上�
 - [A landmark report forecast AI doom by 2030. We checked if it’s on track](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)，MIT Technology Review，2026-12-09
 - [METR：2026 年第四季度能力更新](https://metr.org/blog/2026-11-20-q4-2026-capability-update/)，METR，2026-11-20
 - [AI Has Solved One of Math’s $1 Million Millennium Prize Problems](https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/)，Quanta Magazine，2026-09-08
+- [Navier-Stokes Announcement](https://www.claymath.org/news/navier-stokes-announcement/)，Clay Mathematics Institute，2026-09-11
+- [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update-2/)，Clay Mathematics Institute，2026-12-23
+- [Navier-Stokes lost in translation](https://arxiv.org/abs/2610.08144)，arXiv 预印本，2026-10-06
 - [Gross Domestic Product](https://www.bea.gov/data/gdp/gross-domestic-product)，美国经济分析局，2026-12-23
 - [实际 GDP 同比序列 A191RO1Q156NBEA](https://fred.stlouisfed.org/series/A191RO1Q156NBEA)，FRED，访问于 2026-12-24
 - [Tech giants’ AI buildouts](https://www.cnbc.com/2026/10/30/tech-giants-alphabet-meta-microsoft-amazon-ai-buildouts.html)，CNBC，2026-10-30

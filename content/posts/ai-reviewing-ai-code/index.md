@@ -1,6 +1,6 @@
 ---
 title: "让 AI 审 AI 写的代码，到底有没有用"
-date: 2026-12-24T23:12:57+08:00
+date: 2026-12-31T19:01:03+08:00
 draft: false
 tags: ["AI", "AI Agent", "工程实践", "LLM", "Harness"]
 categories: ["技术"]
