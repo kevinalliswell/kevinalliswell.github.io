@@ -69,9 +69,10 @@
  },
  "BitterSecurity/Decepticon": {
   "dates": [
-   "2026-12-16"
+   "2026-12-16",
+   "2027-01-02"
   ],
-  "release_tag": "v2.2.2"
+  "release_tag": "v3.0.0"
  },
  "Bndrwe/bob": {
   "dates": [
@@ -488,6 +489,12 @@
   ],
   "release_tag": "v0.5.2"
  },
+ "anomalyco/bleed": {
+  "dates": [
+   "2027-01-02"
+  ],
+  "release_tag": ""
+ },
  "anomalyco/blood": {
   "dates": [
    "2026-12-24"
@@ -631,6 +638,12 @@
   ],
   "release_tag": ""
  },
+ "colombo-77/Trapman": {
+  "dates": [
+   "2027-01-02"
+  ],
+  "release_tag": "v1.0.5"
+ },
  "context-dot-dev/blood-browser": {
   "dates": [
    "2026-12-27"
@@ -699,9 +712,10 @@
  "everettjf/PocketNT": {
   "dates": [
    "2026-12-30",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-02"
   ],
-  "release_tag": "v0.5.0"
+  "release_tag": "v0.6.3"
  },
  "firecrawl/firecrawl": {
   "dates": [
@@ -1146,6 +1160,12 @@
    "2026-11-16"
   ],
   "release_tag": "v0.1.161"
+ },
+ "mino-minomushi/NatuPy": {
+  "dates": [
+   "2027-01-02"
+  ],
+  "release_tag": ""
  },
  "mjmirza/app-store-compliance": {
   "dates": [
