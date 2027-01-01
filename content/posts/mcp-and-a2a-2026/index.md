@@ -1,6 +1,6 @@
 ---
 title: "MCP 这半年变了什么，和 A2A 各管什么"
-date: 2026-12-24T23:11:34+08:00
+date: 2027-01-01T18:58:45+08:00
 draft: false
 tags: ["MCP", "AI Agent", "AI", "Agent", "工程实践"]
 categories: ["技术"]
@@ -86,7 +86,7 @@ Tier 1 是 MCP 官方 SDK 里的一级支持档。7 月发布规范时，TypeScr
 - HTTP 请求必须带 `Mcp-Method` 头，调用工具、读资源、取提示词时还要带 `Mcp-Name`；网关和限流器看请求头就能路由，不用解析 JSON 正文。
 - `tools/list` 等列表结果带上 `ttlMs` 和 `cacheScope`，告诉 client 能缓存多久、能否共享。
 - server 中途要向用户确认或补参数时，改用 MRTR（多次往返请求）：先返回 `input_required`，client 带着答案把原请求重发一次，不再需要一直挂着的双向流。
-- 响应流断了不再支持续传，这次请求作废，client 要换一个请求 ID 重发。
+- 响应流断了不再支持续传，这次请求作废；client 要重试，就用新的请求 ID 重新发一次。
 
 发布文给的请求示例长这样：
 
@@ -105,7 +105,7 @@ Mcp-Name: search
 
 协议无状态，不等于你的应用必须无状态。官方建议是：需要跨调用保存东西时，让工具返回一个明确的句柄（handle），模型下次把它当参数传回来。比如“创建草稿”工具返回草稿编号，“追加内容”工具要求传这个编号。好处是模型看得见这个编号，可以在几个工具之间传递。
 
-有一点要自己补上：连接中断后请求会重发，下单、发消息这类有副作用的工具，最好做成重复调用也不出错。这是我从“断流即重发”推出的工程建议，不是规范原文。
+重试时要小心有副作用的工具。官方 12 月 28 日在[工具一页](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)补了提醒：`tools/call` 的响应丢了，工具可能已经执行过，再调一次会重复它的效果；对可信 server 的工具，client 可以参考 `readOnlyHint` 和 `idempotentHint` 两个标注来判断能不能重试。我的建议是再往前一步：下单、发消息这类工具，server 端最好做成重复调用也不出错。
 
 ![改版前后对比](imgs/03.webp)
 
@@ -129,7 +129,7 @@ Mcp-Name: search
 | HTTP+SSE 传输 | 旧的远程传输方式 | Streamable HTTP |
 | 动态客户端注册（DCR） | OAuth 客户端自动注册 | Client ID Metadata Documents（CIMD） |
 
-HTTP+SSE 是例外，两处官方说法口径不同：[弃用登记页](https://modelcontextprotocol.io/specification/2026-07-28/deprecated)写的最早可移除时间是 SEP-2596（生命周期政策提案）定稿后三个月，发布文则说有一年的过渡期。还在用的应尽早迁移。
+HTTP+SSE 是例外，它更急。[弃用登记页](https://modelcontextprotocol.io/specification/2026-07-28/deprecated)（12 月 28 日修订）写的最早可移除时间是“2026-09-03 及之后发布的第一个版本”，其余四项都是 2027-07-28 及之后的第一个版本；发布文则说 HTTP+SSE 有一年的过渡期，两处口径不同。按登记页和下面的发版计划推算，下一版就有资格移除它，是否真的移除由核心维护者在准备发版时决定。还在用的应尽早迁移。
 
 DCR 目前仍可用于兼容不支持 CIMD 的授权服务器，发布文说会在未来某个版本移除。授权部分还收紧了一处：client 收到授权响应里的 `iss`（签发方标识）时，兑换授权码前必须校验。
 
@@ -212,6 +212,8 @@ A2A 官方对比文档还提到一条折中路线：把 A2A 代理里定义清�
 
 - [The 2026-07-28 Specification](https://blog.modelcontextprotocol.io/posts/2026-07-28/)，MCP 官方博客，2026-07-28
 - [Key Changes（2026-07-28 版规范变更清单）](https://modelcontextprotocol.io/specification/2026-07-28/changelog)，Model Context Protocol，2026-07-28 版
+- [Tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)，Model Context Protocol，2026-07-28 版，访问于 2027-01-01
+- [Deprecated Features](https://modelcontextprotocol.io/specification/2026-07-28/deprecated)，Model Context Protocol，2026-07-28 版，访问于 2027-01-01
 - [Enterprise-Managed Authorization: Zero-touch OAuth for MCP](https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/)，MCP 官方博客，2026-06-18
 - [The New MCP Roadmap](https://blog.modelcontextprotocol.io/posts/mcp-roadmap/)，MCP 官方博客，2026-08-22
 - [The Official Ruby SDK for MCP Reaches Tier 1](https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1/)，MCP 官方博客，2026-10-30
