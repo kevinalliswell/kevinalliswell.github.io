@@ -98,7 +98,7 @@ Topics：`compatibility-layer` `directx-12` `dlss` `frame-generation` `nvidia` `
 - 上榜理由：近 24 小时 +591 Stars；创建仅 3 天的新项目
 - 适合谁：适合愿意动手、能接受命令行与邮件往来的隐私关注者；不适合希望完全托管、不想处理回复与表单的人。
 - 留意：项目创建于 2026-11-26，成熟度与长期维护情况 README 未说明，法律效果也因所在司法辖区而异，需自行核实；使用自动发信需提供邮箱 app password（README 称为一次性使用、不保存），并注意经纪商可能要求 ID 照片等额外个人信息。
-- 链接：[仓库](https://github.com/gary23w/f-ck_data_brokers) · [Homepage](https://agent.garrettstimpson.ca/remove)
+- 链接：[仓库](https://github.com/gary23w/f-ck_data_brokers) · [Homepage](https://databrokers.dev/)
 
 ---
 
